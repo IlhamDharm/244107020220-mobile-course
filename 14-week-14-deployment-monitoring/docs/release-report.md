@@ -13,8 +13,8 @@
 | Atribut | Nilai / Bukti |
 | :--- | :--- |
 | **Versi Aplikasi (`pubspec.yaml`)** | `1.2.0+3` (`versionName: 1.2.0`, `versionCode: 3`) |
-| **Baseline CI/CD Sebelumnya** | Commit `18b19c7` — GitHub Actions `Flutter CI #3` (`Run #47657623975`, Success `6m 30s`) |
-| **Artefak Build** | `app-release.apk` & `app-release.aab` (diunggah via CI `week14-beta-builds` & `android-builds`) |
+| **Baseline CI/CD & Build Rilis** | Commit `2ee2447` — GitHub Actions `Flutter CI #6` (`Run #47660740609`, Success `8m 52s`) |
+| **Artefak Build** | `week14-beta-builds` (`80.9 MB` / `84,788,209 bytes`, berisi `app-release.apk` & `app-release.aab`, masa simpan 7 hari) |
 | **Pemeriksaan Format** | `dart format --output=none --set-exit-if-changed .` (**PASS**) |
 | **Pengujian Otomatis** | `flutter test --coverage` — **48 / 48 tests passed** (termasuk 4 unit test `TelemetryService`) |
 

@@ -46,6 +46,9 @@ Folder ini berisi implementasi praktikum **#14 | Deployment dan Monitoring** pad
 | **Format Kode** | `dart format --output=none --set-exit-if-changed .` | `0 changed` | **PASS** |
 | **Analisis Statis** | `flutter analyze --fatal-infos` | `No issues found!` | **PASS** |
 | **Test & Telemetry** | `flutter test --coverage` | `00:05 +48: All tests passed!` (48/48) | **PASS** |
+| **CI/CD & Artefak Beta** | `Flutter CI #6` (`commit 2ee2447`) | `Run #47660740609` (`8m 52s`) -> `week14-beta-builds` (`80.9 MB`) | **PASS** |
+
+<img src="screenshots/01_week14_ci_release_candidate.png" width="700" alt="GitHub Actions Week 14 Beta Release Candidate Success"/>
 
 ---
 
