@@ -127,9 +127,13 @@ No issues found! (ran in 93.1s)
 ```
 
 ### 4. Bukti GitHub Actions & Artefak:
-- **Repository:** `https://github.com/ianmen10/244107020220-mobile-course`
-- **Workflow:** `.github/workflows/flutter-ci.yml` (`Flutter CI`)
-- Setelah commit dan push ke branch `main`, hasil eksekusi tab **Actions** serta artefak **`android-builds`** (`app-release.apk` & `app-release.aab`) didokumentasikan pada folder [`screenshots/`](screenshots/README.md).
+- **Repository:** `https://github.com/IlhamDharm/244107020220-mobile-course`
+- **Workflow:** `.github/workflows/flutter-ci.yml` (`Flutter CI #3`)
+- **Commit:** `18b19c7` (*`fix(week13): pin Flutter 3.47.2 in CI workflow to match local toolchain`*)
+- **Run ID & Status:** `#47657623975` — **Success** (`6m 30s`)
+- **Artefak Rilis (`android-builds`):** Tersedia untuk diunduh (ukuran arsip `80.8 MB` / `84,759,439 bytes`, berisi `app-release.apk` dan `app-release.aab`, masa simpan 7 hari).
+
+<img src="screenshots/01_github_actions_run.png" width="700" alt="GitHub Actions Flutter CI Success"/>
 
 ---
 

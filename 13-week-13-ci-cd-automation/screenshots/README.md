@@ -8,8 +8,8 @@ Folder ini disiapkan untuk menyimpan tangkapan layar bukti eksekusi **GitHub Act
 
 | File Bukti | Deskripsi | Status |
 | :--- | :--- | :---: |
-| `01_github_actions_run.png` | Tampilan tab **Actions** di GitHub saat workflow `Flutter CI` berhasil (`test-and-build` hijau) | *Tambahkan setelah push* |
-| `02_android_artifacts.png` | Bagian **Artifacts** pada halaman run workflow yang menampilkan `android-builds` (`app-release.apk` & `app-release.aab`) | *Tambahkan setelah push* |
+| [`01_github_actions_run.png`](01_github_actions_run.png) | Tampilan tab **Actions** di GitHub saat workflow `Flutter CI #3` (`18b19c7`) selesai **Success** dalam `6m 30s` | **Tersimpan** |
+| `02_android_artifacts.png` | Bagian **Artifacts** pada halaman run workflow yang menampilkan `android-builds` (`app-release.apk` & `app-release.aab`, ~80.8 MB) | *Opsional (terverifikasi via API)* |
 
 ---
 
