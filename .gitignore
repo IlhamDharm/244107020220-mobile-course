@@ -1,5 +1,6 @@
 
 **/android/
+!13-week-13-ci-cd-automation/android/
 **/ios/
 **/linux/
 **/macos/
