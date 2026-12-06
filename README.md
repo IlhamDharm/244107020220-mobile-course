@@ -28,6 +28,27 @@ Tujuan utama pembuatan repositori ini adalah untuk:
 - `02-week-2=declarative-ui-responsive-design/`  
   Folder ini berisi latihan lanjutan terkait pemrograman UI declarative dan desain antarmuka yang responsif.
 
+- `03-week-3=Navigation & State Management/`  
+  Folder ini berisi implementasi navigasi dan manajemen state.
+
+- `07-week-7-clean-architecture/`  
+  Folder ini berisi arsitektur bersih (*Clean Architecture*) berbasis feature-first.
+
+- [`09-week-8-ai-assisted-development/`](09-week-8-ai-assisted-development/README.md)  
+  Folder ini berisi praktikum AI-Assisted Development / Vibe Coding (Minggu 9), meliputi implementasi fitur pencarian catatan dengan Riverpod & Clean Architecture, penanganan halusinasi AI, audit perbandingan usulan, unit & widget testing, dan log prompt 5 slot.
+
+- [`10-week-10-ai-feature-integration/`](10-week-10-ai-feature-integration/README.md)  
+  Folder ini berisi praktikum Integrasi Fitur AI (Minggu 10), meliputi integrasi Google Gemini AI API & 9Router OpenAI Gateway, layanan `AiService` dengan `FlutterSecureStorage`, antarmuka chat *Campus AI Assistant*, quick prompt chips, mitigasi risiko privasi & biaya, dialog fallback error handling (*"Layanan AI Sibuk"*), dokumentasi screenshots visual, serta 24/24 unit & widget test.
+
+- [`11-week-11-performance-optimization/`](11-week-11-performance-optimization/README.md)  
+  Folder ini berisi praktikum Optimasi Performa (Minggu 11), meliputi analisis profiling CPU & Memori dengan Flutter DevTools (Flame Chart before vs after), pengurangan widget rebuild berlebih dengan konstruktor `const` & Riverpod `.select()`, isolasi render layer dengan `RepaintBoundary`, infinite scroll pagination & lazy loading, strategi caching Stale-While-Revalidate, pencegahan memory leak, dokumen temuan & laporan komparasi metrik, serta 28/28 unit & widget test.
+
+- [`12-week-12-testing-quality-assurance/`](12-week-12-testing-quality-assurance/README.md)  
+  Folder ini berisi praktikum Pengujian dan Jaminan Kualitas (Minggu 12), meliputi strategi pengujian berjenjang (Testing Pyramid), unit testing logika bisnis & kasus batas (*edge cases* input kosong/spasi/panjang karakter), pengujian async dengan abstraksi kontrak & `FakeTaskRepository`, widget testing interaksi antarmuka pengguna (`NotesPage` dialog form & `Key`), integration testing alur utama aplikasi (`integration_test/app_test.dart`), analisis statis (*Quality Gate* `flutter analyze` 0 issues & `dart format`), laporan cakupan pengujian (*Code Coverage* LCOV 64.93% overall & 100% domain layer), dokumentasi visual screenshot, serta jawaban lengkap 3 pertanyaan refleksi modul.
+
+- [`13-week-13-ci-cd-automation/`](13-week-13-ci-cd-automation/README.md)  
+  Folder ini berisi praktikum CI/CD dan Otomatisasi (Minggu 13), meliputi konfigurasi pipeline GitHub Actions ([`.github/workflows/flutter-ci.yml`](.github/workflows/flutter-ci.yml)) untuk otomatisasi `flutter pub get`, `dart format --output=none --set-exit-if-changed .`, `flutter analyze --fatal-infos`, `flutter test --coverage`, pembangunan `app-release.apk` dan `app-release.aab`, pengunggahan artefak `android-builds`, penerapan Semantic Versioning (`1.1.0+2`), analisis risiko keamanan, serta jawaban lengkap 3 pertanyaan refleksi modul.
+
 ## Prasyarat
 
 Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:
