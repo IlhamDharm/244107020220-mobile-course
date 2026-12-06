@@ -49,6 +49,9 @@ Tujuan utama pembuatan repositori ini adalah untuk:
 - [`13-week-13-ci-cd-automation/`](13-week-13-ci-cd-automation/README.md)  
   Folder ini berisi praktikum CI/CD dan Otomatisasi (Minggu 13), meliputi konfigurasi pipeline GitHub Actions ([`.github/workflows/flutter-ci.yml`](.github/workflows/flutter-ci.yml)) untuk otomatisasi `flutter pub get`, `dart format --output=none --set-exit-if-changed .`, `flutter analyze --fatal-infos`, `flutter test --coverage`, pembangunan `app-release.apk` dan `app-release.aab`, pengunggahan artefak `android-builds`, penerapan Semantic Versioning (`1.1.0+2`), analisis risiko keamanan, serta jawaban lengkap 3 pertanyaan refleksi modul.
 
+- [`14-week-14-deployment-monitoring/`](14-week-14-deployment-monitoring/README.md)  
+  Folder ini berisi praktikum Deployment dan Monitoring (Minggu 14), meliputi penyiapan kandidat rilis beta (`1.2.0+3`), pembangunan AAB/APK rilis di CI (`week14-beta-builds`), implementasi `TelemetryService` dengan handler error global (`FlutterError.onError` & `PlatformDispatcher.instance.onError`), filter event non-sensitif dan redaksi PII/kredensial (`sanitizeLogContext`), laporan rilis lengkap ([`docs/release-report.md`](14-week-14-deployment-monitoring/docs/release-report.md)), 48/48 unit & widget test, serta jawaban lengkap 3 pertanyaan refleksi modul.
+
 ## Prasyarat
 
 Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:
