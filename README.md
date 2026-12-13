@@ -31,6 +31,15 @@ Tujuan utama pembuatan repositori ini adalah untuk:
 - `03-week-3=Navigation & State Management/`  
   Folder ini berisi implementasi navigasi dan manajemen state.
 
+- [`04-week-4=api/`](04-week-4=api/README.md)  
+  Folder ini berisi implementasi integrasi REST API, pagination, dan penanganan error jaringan.
+
+- [`05-week-5=offline_notes/`](05-week-5=offline_notes/README.md)  
+  Folder ini berisi implementasi penyimpanan offline-first dengan SQLite dan sinkronisasi data.
+
+- [`06-week-6=campus_notify/`](06-week-6=campus_notify/README.md)  
+  Folder ini berisi implementasi autentikasi, penyimpanan token, dan notifikasi aplikasi kampus.
+
 - `07-week-7-clean-architecture/`  
   Folder ini berisi arsitektur bersih (*Clean Architecture*) berbasis feature-first.
 
