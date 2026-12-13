@@ -52,6 +52,9 @@ Tujuan utama pembuatan repositori ini adalah untuk:
 - [`14-week-14-deployment-monitoring/`](14-week-14-deployment-monitoring/README.md)  
   Folder ini berisi praktikum Deployment dan Monitoring (Minggu 14), meliputi penyiapan kandidat rilis beta (`1.2.0+3`), pembangunan AAB/APK rilis di CI (`week14-beta-builds`), implementasi `TelemetryService` dengan handler error global (`FlutterError.onError` & `PlatformDispatcher.instance.onError`), filter event non-sensitif dan redaksi PII/kredensial (`sanitizeLogContext`), laporan rilis lengkap ([`docs/release-report.md`](14-week-14-deployment-monitoring/docs/release-report.md)), 48/48 unit & widget test, serta jawaban lengkap 3 pertanyaan refleksi modul.
 
+- [`15-week-15-secure-mobile-development/`](15-week-15-secure-mobile-development/README.md)  
+  Folder ini berisi praktikum Secure Mobile Development (Minggu 15), meliputi pemodelan ancaman OWASP Mobile Top 10 (2024) ([`docs/threat-model.md`](15-week-15-secure-mobile-development/docs/threat-model.md)), audit keamanan & perbaikan nyata ([`docs/security-review.md`](15-week-15-secure-mobile-development/docs/security-review.md)), pengelolaan risiko sisa ([`docs/risk-register.md`](15-week-15-secure-mobile-development/docs/risk-register.md)), *hardening* penghapusan API key dari URL query string, `allowBackup="false"` & `network_security_config.xml`, abstraksi `TokenStore`, helper *certificate pinning* `buildPinnedDio`, build release `--obfuscate --split-debug-info`, 52/52 unit & security tests, serta jawaban lengkap 4 pertanyaan refleksi modul.
+
 ## Prasyarat
 
 Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:

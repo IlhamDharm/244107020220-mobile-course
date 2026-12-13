@@ -2,6 +2,7 @@
 **/android/
 !13-week-13-ci-cd-automation/android/
 !14-week-14-deployment-monitoring/android/
+!15-week-15-secure-mobile-development/android/
 **/ios/
 **/linux/
 **/macos/
